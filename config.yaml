@@ -1,0 +1,15 @@
+report:
+  month: "2025-12"
+  currency: "PLN"
+
+paths:
+  input_dir: "input"
+  output_dir: "output"
+
+vat:
+  allowed_rates: [23, 8, 5, 0]
+  tolerance: 0.02
+
+general:
+  save_parsed_csv: true
+  save_validation_errors: true
